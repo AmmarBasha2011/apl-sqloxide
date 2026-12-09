@@ -1,20 +1,20 @@
 {
-  "name": "sqloxide",
-  "package": "sqloxide",
-  "version": "1.0.0",
-  "title": "مكتبة sqloxide — مكتبة sqloxide للغة APL للغة APL",
-  "description": "مكتبة sqloxide للغة APL. كلمات عربية للغة APL تلف حزمة sqloxide.",
-  "entry": "sqloxide_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sqloxide"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sqloxide"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sqloxide"
+ "name": "sqloxide",
+ "package": "sqloxide",
+ "version": "1.0.0",
+ "title": "مكتبة sqloxide للغة APL",
+ "description": "مكتبة sqloxide للغة APL. كلمات عربية للغة APL تلف حزمة sqloxide.",
+ "entry": "sqloxide_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sqloxide"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sqloxide"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sqloxide"
 }
