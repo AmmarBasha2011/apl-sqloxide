@@ -3,7 +3,7 @@
  "package": "sqloxide",
  "version": "1.0.0",
  "title": "مكتبة sqloxide للغة APL",
- "description": "مكتبة sqloxide للغة APL. كلمات عربية للغة APL تلف حزمة sqloxide.",
+ "description": "تحليل استعلامات SQL بسرعة بأسماء عربية: الشجرة والتحويل.",
  "entry": "sqloxide_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
